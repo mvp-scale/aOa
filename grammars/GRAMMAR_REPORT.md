@@ -10,7 +10,7 @@ Special thanks to [**@alexaandru**](https://github.com/alexaandru) for creating 
 
 ---
 
-**Generated**: 2026-12-13 21:07 UTC | **Grammars**: 509 | **All platforms pass**: 505/509 | **Contributors**: 346 | **Source**: [go-sitter-forest](https://github.com/alexaandru/go-sitter-forest)
+**Generated**: 2026-12-20 11:52 UTC | **Grammars**: 509 | **All platforms pass**: 505/509 | **Contributors**: 346 | **Source**: [go-sitter-forest](https://github.com/alexaandru/go-sitter-forest)
 
 ## Platform Summary
 
